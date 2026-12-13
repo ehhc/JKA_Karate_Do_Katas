@@ -1,13 +1,3 @@
-/**
- * Theme-Toggle
- */
-document.getElementById('theme-toggle').addEventListener('click', function () {
-    const html = document.documentElement;
-    const currentTheme = html.getAttribute('data-kern-theme');
-    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
-    html.setAttribute('data-kern-theme', newTheme);
-});
-
 for(const jumper of document.getElementsByClassName("videoJumper")){
     jumper.addEventListener('click', function () {
         document.getElementById("video1").hidden = true;
